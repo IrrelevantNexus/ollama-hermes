@@ -1,0 +1,17 @@
+# Local secrets (keep .env.example publishable if one is added later)
+.env
+.env.*
+!.env.example
+
+# Hermes config, credentials, sessions, memory, and runtime state
+/hermes-data/
+
+# Local Ollama data, if configured as a bind mount
+/ollama-data/
+
+# Public certificate copied from the LAN HTTPS proxy for client trust setup
+/hermes-lan-root.crt
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

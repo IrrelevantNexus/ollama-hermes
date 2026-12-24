@@ -1,0 +1,4 @@
+{$HERMES_TLS_HOST} {
+	tls internal
+	reverse_proxy hermes:8642
+}
